@@ -1,0 +1,2 @@
+timestamp_utc,timestamp_ms,fix_type,latitude,longitude,altitude_m,satellites,hdop,speed_mps,heading_deg,temperature_c,humidity_pct,pressure_hpa,gas_ohm,wifi_geo_valid,wifi_geo_lat,wifi_geo_lon,wifi_geo_accuracy_m,wifi_geo_age_s,wifi_rssi_dbm,vbat_v
+2026-05-27T06:50:44Z,32990,3,-33.809991,150.990129,25.4,18,0.9,0.4,180.0,24.22,78.42,1015.23,91302,0,,,,,-52,3.95

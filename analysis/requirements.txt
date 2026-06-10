@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+pyproj
+pykrige
+scipy
+contextily
+boto3
